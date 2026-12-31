@@ -5,7 +5,8 @@ I'm a full-stack developer at the Punjab Information Technology Board (PITB), wh
 <p>
 <a href="mailto:hafizismail608@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email me"></a>
 <a href="https://linkedin.com/in/hafizismail608"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
-<a href="https://paid-content.punjab.gov.pk"><img src="assets/btn-library.svg" height="42" alt="View live project: Punjab E-Library"></a>
+<!-- Portfolio: put the real address in href, then rename the button -->
+<a href="https://github.com/hafizismail608"><img src="assets/btn-portfolio.svg" height="42" alt="Portfolio (coming soon)"></a>
 </p>
 
 ## What I've built
