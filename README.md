@@ -5,7 +5,7 @@ I'm a full-stack developer at the Punjab Information Technology Board (PITB), wh
 <p>
 <a href="mailto:hafizismail608@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email me"></a>
 <a href="https://linkedin.com/in/hafizismail608"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
-<a href="https://ismail-ahmad-dev.vercel.app"><img src="assets/btn-portfolio-live.svg" height="42" alt="Portfolio"></a>
+<a href="https://ismail-ahmad-dev.vercel.app"><img src="assets/btn-open-portfolio.svg" height="42" alt="Portfolio"></a>
 </p>
 
 ## What I've built
