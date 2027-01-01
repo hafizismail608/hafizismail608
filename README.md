@@ -34,7 +34,7 @@ Jarvis builds on the open-source OpenJarvis, Ollama, n8n and Paperclip projects.
 
 <p align="center">
 <img src="assets/dishforge.svg" width="410" alt="Dishforge: one platform, a branded app per restaurant">
-<a href="https://github.com/hafizismail608/FYP-Phase-1"><img src="assets/translearn.svg" width="410" alt="TransLearn LMS: AI dubbing for lectures in 20+ languages"></a>
+<img src="assets/translearn.svg" width="410" alt="TransLearn LMS: AI dubbing for lectures in 20+ languages">
 <img src="assets/psc.svg" width="410" alt="AJK PSC job portal: applications and bank payments, end to end">
 <a href="https://paid-content.punjab.gov.pk"><img src="assets/elibrary.svg" width="410" alt="Punjab E-Library: digital reading for the public, with user accounts"></a>
 <img src="assets/chatbot.svg" width="410" alt="E-Library assistant: AI chatbot that answers from library data">
@@ -44,7 +44,7 @@ Jarvis builds on the open-source OpenJarvis, Ollama, n8n and Paperclip projects.
 | Project | What it does | Built with |
 |---|---|---|
 | **Dishforge** (in development) | Multi-tenant SaaS that gives each restaurant its own ordering app and storefront, with Stripe payments and apps for staff and the platform owner | Laravel 12, React Native, Expo, TypeScript, Electron, Stripe |
-| **[TransLearn LMS](https://github.com/hafizismail608/FYP-Phase-1)** | Learning platform with AI dubbing, generated quizzes, a study assistant that answers from course material, and live engagement tracking | Python, Flask, Whisper, Gemini, Pinecone, OpenCV |
+| **TransLearn LMS** | Learning platform with AI dubbing, generated quizzes, a study assistant that answers from course material, and live engagement tracking | Python, Flask, Whisper, Gemini, Pinecone, OpenCV |
 | **AJK PSC job portal** | Candidates apply, pay through the bank and track their status. Staff manage postings, shortlists and results with role-based access | React, Laravel 12, MySQL, bank payment API |
 | **[Punjab E-Library](https://paid-content.punjab.gov.pk)** | Digital library with accounts, per-user access and an AI support chatbot | React, Laravel, MySQL, Docker, Groq, Gemini, Pinecone |
 | **Urdu voice agent** (in development) | Handles complaint calls in Urdu, transcribes them live and turns them into tickets for the right department | Laravel 12, Next.js, PostgreSQL, WebSockets, Vapi |
